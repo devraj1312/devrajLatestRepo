@@ -36,7 +36,14 @@ const Footer = () => {
             </p>
 
             <div className="social-icons">
-              <a href="https://www.instagram.com/ujjayintirthyatra?igsh=MW5maHk2cm5tejdjeg=="><FaInstagram /></a>
+              <a
+                href="https://www.instagram.com/ujjaintirthyatra/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow us on Instagram"
+              >
+                <FaInstagram />
+              </a>
             </div>
 
           </div>
