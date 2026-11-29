@@ -97,8 +97,11 @@ const CabStaySection = () => {
 
             </ul>
 
-            <button className="cabstay-btn">
-              COMING SOON →
+            <button
+              className="cabstay-btn"
+              onClick={() => window.location.href = "https://ghumnafirna.com/hotels"}
+            >
+              BOOK Hotel NOW →
             </button>
 
           </div>

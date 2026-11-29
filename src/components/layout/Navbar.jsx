@@ -4,7 +4,7 @@ import {
   FaHome,
   FaTaxi,
   FaPrayingHands,
-  FaPlaceOfWorship,FaWhatsapp, FaPhoneAlt ,FaHotel
+  FaPlaceOfWorship,FaWhatsapp, FaPhoneAlt ,FaHotel, FaInstagram 
 } from "react-icons/fa";
 import logo2 from "../../assets/images/logo2.png";
 
@@ -41,7 +41,7 @@ const Navbar = () => {
           <div className="nav-contact">
 
             <a
-              href="https://wa.me/917470922939"
+              href="https://wa.me/917804025072"
               target="_blank"
               rel="noopener noreferrer"
               className="nav-whatsapp"
@@ -51,11 +51,21 @@ const Navbar = () => {
             </a>
 
             <a
-              href="tel:+917470922939"
+              href="tel:+917804025072"
               className="nav-call"
               aria-label="Call"
             >
               <FaPhoneAlt />
+            </a>
+
+            <a
+              href="https://www.instagram.com/ujjaintirthyatra/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="nav-insta"
+              aria-label="Instagram"
+            >
+              <FaInstagram />
             </a>
 
           </div>
@@ -86,7 +96,6 @@ const Navbar = () => {
 
         <a
           href="https://ghumnafirna.com/hotels"
-          target="_blank"
           rel="noopener noreferrer"
         >
           <FaHotel />
