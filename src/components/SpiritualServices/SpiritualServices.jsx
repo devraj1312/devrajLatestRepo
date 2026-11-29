@@ -140,10 +140,14 @@ const SpiritualServices = () => {
           </Link>
 
           {/* HOTEL */}
-          {/* <Link to="/hotels" className="service-card-link"> */}
+          <a
+            href="https://ghumnafirna.com/hotels"
+            className="service-card-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <div className="service-card">
               <div className="service-image">
-
                 <img
                   src={hotelImg}
                   alt="Hotels"
@@ -152,11 +156,9 @@ const SpiritualServices = () => {
                 <div className="service-icon">
                   <FaHotel />
                 </div>
-
               </div>
 
               <div className="service-content">
-
                 <h3>Stay Services</h3>
 
                 <p>
@@ -165,14 +167,12 @@ const SpiritualServices = () => {
                 </p>
 
                 <button>
-                  Coming Soon
+                  View Packages
                   <FaArrowRight />
                 </button>
-
               </div>
-
             </div>
-          {/* </Link> */}
+          </a>
         </div>
       </div>
 
