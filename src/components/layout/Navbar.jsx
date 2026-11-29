@@ -4,7 +4,7 @@ import {
   FaHome,
   FaTaxi,
   FaPrayingHands,
-  FaPlaceOfWorship,FaWhatsapp, FaPhoneAlt
+  FaPlaceOfWorship,FaWhatsapp, FaPhoneAlt ,FaHotel
 } from "react-icons/fa";
 import logo2 from "../../assets/images/logo2.png";
 
@@ -27,9 +27,15 @@ const Navbar = () => {
             <NavLink to="/">Home</NavLink>
             <NavLink to="/cabs">Cabs</NavLink>
             <NavLink to="/pooja">Pooja</NavLink>
+            <a
+              href="https://ghumnafirna.com/hotels"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Hotels
+            </a>
             <NavLink to="/darshan">Darshan</NavLink>
             <NavLink to="/about">About Us</NavLink>
-            <NavLink to="/help">Help Us</NavLink>
           </div>
 
           <div className="nav-contact">
@@ -77,6 +83,15 @@ const Navbar = () => {
           <FaPlaceOfWorship />
           <span>Darshan</span>
         </NavLink>
+
+        <a
+          href="https://ghumnafirna.com/hotels"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <FaHotel />
+          <span>Hotels</span>
+        </a>
       </div>
     </>
   );
